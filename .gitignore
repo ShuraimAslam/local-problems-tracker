@@ -1,0 +1,10 @@
+# Excel files
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env (if any)
+venv/
+.env
